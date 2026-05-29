@@ -87,7 +87,7 @@ function App() {
               <div className="bg-white rounded-[28px] h-[420px] flex items-center justify-center overflow-hidden">
                 <div className="text-center px-6">
                   <div className="w-32 h-32 rounded-full bg-blue-100 mx-auto mb-5 flex items-center justify-center text-blue-900 text-xl font-bold">
-                   <img className='rounded-full h-30 w-30' src='/image_6921153d.png'/>
+                   <img className='rounded-full h-30 w-30' src='/pic.jpeg'/>
               
                   </div>
 
@@ -122,7 +122,7 @@ function App() {
 
             <div className="grid grid-cols-2 gap-5 mt-10">
               <div className="bg-white rounded-3xl p-6 shadow-md border border-slate-100">
-                <h3 className="text-3xl font-black text-blue-900">1+</h3>
+                <h3 className="text-3xl font-black text-blue-900">2+</h3>
                 <p className="text-slate-500 mt-2">Years Experience</p>
               </div>
 
